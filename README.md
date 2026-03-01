@@ -1,15 +1,15 @@
 # UnibCAD
 A simple 2D circuit design tool focusing on ease of use.
 
-###Clean View:
+### Clean View:
 
 Frameless window for a focused workspace.
 
-###Simple 2D Interface:
+### Simple 2D Interface:
 
 Intuitive design for quick prototyping.
 
-###Included Parts
+### Included Parts
 
 ・NPN Transistor (EBC)
 
@@ -23,7 +23,7 @@ Intuitive design for quick prototyping.
 
 ・IC
 
-###How to Run
+### How to Run
 Download from Releases.
 
 Extract and run SnapCircuit.exe.
